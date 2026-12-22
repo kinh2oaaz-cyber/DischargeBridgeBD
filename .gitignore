@@ -43,3 +43,7 @@ frontend/playwright-report/
 frontend/blob-report/
 pytest-output.txt
 *.log
+
+# Vercel CLI
+frontend/.vercel/
+.vercel/
