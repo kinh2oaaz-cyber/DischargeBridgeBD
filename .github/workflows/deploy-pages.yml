@@ -1,11 +1,8 @@
 name: Deploy Frontend to GitHub Pages
 
 on:
-  # Deploy automatically after CI succeeds on main (failed tests block deployment).
-  workflow_run:
-    workflows: ["CI"]
-    types: [completed]
-    branches: [main]
+  # Manual only: the production frontend is deployed to Vercel.
+  # Kept as an optional GitHub Pages alternative (currently live).
   workflow_dispatch:
 
 permissions:

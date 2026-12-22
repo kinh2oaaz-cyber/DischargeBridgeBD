@@ -60,9 +60,9 @@ See [SECURITY_AND_PRIVACY_REVIEW.md](SECURITY_AND_PRIVACY_REVIEW.md). No critica
 
 ## 9. Deployment readiness
 
-- **GitHub:** code pushed to `main`; CI runs on every push/PR; Pages deployment is enabled (`build_type=workflow`) and deploys the frontend after CI succeeds.
-- **Frontend URL (live):** https://kinh2oaaz-cyber.github.io/DischargeBridgeBD/ - verified 200, manifest served, deep links handled by the `404.html` SPA redirect.
-- **Backend:** GitHub Pages cannot run FastAPI. A Python host with a public HTTPS URL is still required, and `VITE_API_ORIGIN` (repository variable) must point to it. Until then the deployed site loads but API calls fail.
+- **GitHub:** code pushed to `main`; CI runs on every push/PR. The Pages workflow is manual (the GitHub Pages deployment remains live as an alternative).
+- **Frontend target:** Vercel (`frontend/vercel.json`) - pending the owner connecting the Vercel account. The live GitHub Pages site is https://kinh2oaaz-cyber.github.io/DischargeBridgeBD/ (verified 200, manifest served, SPA deep links).
+- **Backend:** the frontend host serves static files only. A Python host with a public HTTPS URL is required, and `VITE_API_ORIGIN` must point to it. Until then the deployed site loads but API calls fail.
 - **Database:** Supabase, unchanged and migrated.
 
 ## 10. Test results (this checkout)
@@ -82,7 +82,7 @@ GitHub Actions run `51008372753`: **success** (backend + frontend jobs). GitHub 
 
 | Question | Answer |
 |---|---|
-| Deployment ready? | **Yes** for the frontend on GitHub Pages; the backend still needs a host. |
+| Deployment ready? | **Yes** for the frontend (Vercel config ready; GitHub Pages currently live); the backend still needs a host. |
 | Controlled pilot ready? | **No** - warning rules and guides await clinician sign-off; no privacy/clinical governance review has been completed. |
 | Real-patient use ready? | **No** - no clinical validation or regulatory assessment exists. |
 | Clinical review complete? | **No** - content remains `in_review` unless a verified professional approves it via the review endpoints. |

@@ -1,8 +1,8 @@
 # Production Verification
 
-**Date:** 2026-12-22 · **Status:** deployment prepared, **not yet live**.
+**Date:** 2026-12-22 · **Status:** Vercel deployment pending (GitHub Pages alternative is live).
 
-The frontend deploys to GitHub Pages automatically. A public backend host is still required for the API. Those credentials are not available in this environment, so live checks below are marked as pending instead of being claimed.
+The frontend is configured for Vercel (frontend/vercel.json); the Vercel account must be connected by the owner. A public backend host is still required for the API. Those credentials are not available in this environment, so live checks below are marked as pending instead of being claimed.
 
 ## What was verified locally
 
@@ -23,7 +23,7 @@ The frontend deploys to GitHub Pages automatically. A public backend host is sti
 |---|---|
 | Frontend URL loads | Open `https://<app>.vercel.app` |
 | Backend URL reachable | `curl https://<api>/api/v1/health/ready` |
-| CORS between them | Sign in from the GitHub Pages URL - the browser must not block the API |
+| CORS between them | Sign in from the Vercel URL - the browser must not block the API |
 | Cross-origin refresh cookie | Sign in, reload, stay signed in (requires `ALLOWED_ORIGINS` to be exact and HTTPS) |
 | Direct URL refresh | Open `/app/recovery` directly |
 | PWA install prompt | Chrome DevTools → Application → Manifest (production build only) |

@@ -7,26 +7,25 @@ Two independently deployable pieces: the **FastAPI backend** (with PostgreSQL) a
 | Component | Service |
 |---|---|
 | Source code | GitHub (`kinh2oaaz-cyber/DischargeBridgeBD`) |
-| Frontend | **GitHub Pages** - `https://kinh2oaaz-cyber.github.io/DischargeBridgeBD/` (`.github/workflows/deploy-pages.yml`) |
-| Backend | Any Python host (Render/Railway/Fly.io/VPS) - **GitHub Pages cannot run FastAPI** |
+| Frontend | **Vercel** (`frontend/vercel.json`) |
+| Backend | Any Python host (Render/Railway/Fly.io/VPS) - the frontend host cannot run FastAPI |
 | Database | Supabase PostgreSQL (existing project) |
 | CI | GitHub Actions (`.github/workflows/ci.yml`) |
 
-### Frontend on GitHub Pages
+### Frontend on Vercel
 
-1. Repository Settings → Pages → Source: **GitHub Actions** (already enabled).
-2. `.github/workflows/deploy-pages.yml` runs after CI succeeds on `main`, builds with
-   `VITE_BASE_PATH=/<repository>/` and uploads `frontend/dist`.
-3. Set the repository variable `VITE_API_ORIGIN` (Settings → Variables → Actions) to the
-   public backend URL once the backend is hosted. Without it the site loads but API calls
-   have nowhere to go.
-4. Deep links work through the `404.html` SPA redirect already included.
+1. Import the GitHub repository in Vercel and set **Root Directory** to `frontend`.
+2. Environment variable: `VITE_API_ORIGIN=https://<backend-host>` (public; never a secret).
+3. Build command `npm run build`, output `dist` - Vercel reads `frontend/vercel.json`, which also handles SPA rewrites, `no-cache` for `sw.js` and security headers.
+4. Every push to `main` deploys; pull requests get preview URLs.
 
 ### Backend hosting
 
-GitHub Pages serves static files only. The API needs a runtime host with a public HTTPS
-URL (Render, Railway, Fly.io or a VPS). Configure `ALLOWED_ORIGINS` there with the exact
-Pages origin `https://kinh2oaaz-cyber.github.io`.
+The API needs a runtime host with a public HTTPS URL (Render, Railway, Fly.io or a VPS).
+Configure `ALLOWED_ORIGINS` there with the exact Vercel origin (e.g.
+`https://dischargebridge.vercel.app`).
+
+> GitHub Pages (`.github/workflows/deploy-pages.yml`, manual) is kept as an alternative static host and is currently live at `https://kinh2oaaz-cyber.github.io/DischargeBridgeBD/`.
 
 ## 1. Backend (FastAPI + PostgreSQL)
 
