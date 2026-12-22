@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import pytest
 from fastapi.testclient import TestClient
 
 from app.core.config import settings
@@ -10,6 +11,12 @@ from seed_content import seed_warning_rules
 from tests.helpers import auth, register
 
 CAPTURED: dict[str, str] = {}
+
+
+@pytest.fixture(autouse=True)
+def _provider_configured(monkeypatch):
+    """Tests must never depend on a real provider key being present."""
+    monkeypatch.setattr(dxgpt, "is_configured", lambda: True)
 
 
 def _fake_ask(answer: str = "Take your medicine after food.", sources=None):

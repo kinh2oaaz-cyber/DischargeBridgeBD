@@ -32,6 +32,7 @@ os.environ["API_RATE_LIMIT_PER_MINUTE"] = "100000"
 os.environ["AI_RATE_LIMIT_PER_MINUTE"] = "1000"
 os.environ["GROQ_API_KEY"] = ""
 os.environ["AI_API_KEY"] = ""  # never let a real provider key reach the tests
+os.environ["DXGPT_API_KEY"] = ""
 os.environ["DOCUMENT_STORAGE_PATH"] = tempfile.mkdtemp(prefix="dbbridge_test_docs_")
 os.environ["REMINDERS_ENABLED"] = "false"
 
