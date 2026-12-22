@@ -127,6 +127,17 @@ All configuration is environment-driven - see [`.env.example`](.env.example) and
 - [User Guide](docs/USER_GUIDE.md)
 - [Testing](docs/TESTING.md)
 
+## Production deployment
+
+| Component | Service | Config in repo |
+|---|---|---|
+| Frontend | Vercel | `frontend/vercel.json` |
+| Backend | Render | `render.yaml` |
+| Database | Supabase PostgreSQL | existing project |
+| CI | GitHub Actions | `.github/workflows/ci.yml` |
+
+Live URLs: **not deployed yet** - the Vercel and Render accounts must be connected by the owner. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [docs/ENVIRONMENT_VARIABLES.md](docs/ENVIRONMENT_VARIABLES.md).
+
 ## Known limitations
 
 - The AI interpretation path requires a Groq API key and was **not verified end-to-end in this environment** (no key configured). The deterministic fallback path is fully tested.
