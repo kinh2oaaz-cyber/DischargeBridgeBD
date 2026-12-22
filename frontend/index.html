@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f6b62" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="DischargeBridge" />
+    <meta name="robots" content="index, follow" />
+
+    <title>DischargeBridge BD - From Hospital to Home, Safely</title>
+    <meta
+      name="description"
+      content="Understand your hospital discharge papers, track medicines and follow-up visits, and know when to seek help. English and Bangla. Educational support - not a replacement for your doctor."
+    />
+
+    <!-- Open Graph / social preview (set og:url / og:image at deployment) -->
+    <meta property="og:site_name" content="DischargeBridge BD" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DischargeBridge BD - From Hospital to Home, Safely" />
+    <meta
+      property="og:description"
+      content="Understand your discharge papers, keep track of medicines and follow-ups, and know when to seek help."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="DischargeBridge BD" />
+    <meta
+      name="twitter:description"
+      content="Understand your discharge papers, keep track of medicines and follow-ups, and know when to seek help."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Restores a deep link redirected through 404.html on GitHub Pages.
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, '', l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

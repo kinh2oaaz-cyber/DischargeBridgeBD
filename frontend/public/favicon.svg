@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DischargeBridge BD">
+  <rect width="64" height="64" rx="16" fill="#0f6b62"/>
+  <!-- bridge arch -->
+  <path d="M14 44c0-10 8-18 18-18s18 8 18 18" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M22 44v-7M32 44v-11M42 44v-7" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <!-- pulse line -->
+  <path d="M12 48h10l3-6 4 10 4-14 3 10h16" fill="none" stroke="#a7e8dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

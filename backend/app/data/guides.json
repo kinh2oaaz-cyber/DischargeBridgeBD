@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "dengue-recovery-after-discharge",
+    "category": "Infection",
+    "audience": "patient",
+    "title_en": "Recovering after dengue",
+    "title_bn": "ডেঙ্গুর পর সুস্থ হওয়া",
+    "description_en": "Fluids, rest and the warning signs that mean you should go back to hospital after dengue.",
+    "description_bn": "ডেঙ্গুর পর তরল, বিশ্রাম এবং কোন লক্ষণে আবার হাসপাতালে যেতে হবে।",
+    "content_en": "## The first days at home\nDengue often leaves you tired for one to two weeks. Rest, and drink fluids (water, oral saline, soup) regularly - small sips if you feel sick.\n\n## Watch your urine\nYou should pass urine every few hours. Very little urine, dizziness when standing, or a dry mouth suggests dehydration - contact your hospital.\n\n## Warning signs - go back now\n- Bleeding gums, nosebleeds, blood in vomit or stool\n- Severe belly pain, repeated vomiting, not keeping fluids down\n- Restlessness, confusion, or unusual sleepiness\n- Cold clammy skin or fainting\n\n## Medicines\nDo not take aspirin, ibuprofen or other painkillers unless your doctor prescribed them - they can increase bleeding.\n\n## Checks\nAttend your follow-up and repeat the blood test if your doctor asked for it.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## বাড়িতে প্রথম দিনগুলো\nডেঙ্গুর পর সাধারণত এক থেকে দুই সপ্তাহ ক্লান্তি থাকে। বিশ্রাম নিন এবং নিয়মিত তরল পান করুন (পানি, খাবার স্যালাইন, স্যুপ) - বমি ভাব হলে অল্প অল্প করে।\n\n## প্রস্রাব খেয়াল করুন\nকয়েক ঘণ্টা পর পর প্রস্রাব হওয়া উচিত। প্রস্রাব খুব কম, দাঁড়ালে মাথা ঘোরা বা মুখ শুকনো মানে পানিশূন্যতা - হাসপাতালে যোগাযোগ করুন।\n\n## বিপদচিহ্ন - আবার যান\n- মাড়ি বা নাক দিয়ে রক্ত, বমি বা পায়খানায় রক্ত\n- তীব্র পেটে ব্যথা, বারবার বমি, তরল কিছু পেটে না থাকা\n- অস্থিরতা, বিভ্রান্তি বা অস্বাভাবিক ঘুম ঘুম ভাব\n- ঠান্ডা ঘামে ভেজা ত্বক বা অজ্ঞান হয়ে যাওয়া\n\n## ওষুধ\nচিকিৎসকের পরামর্শ ছাড়া অ্যাসপিরিন, আইবুপ্রোফেন বা অন্য ব্যথানাশক খাবেন না - এগুলো রক্তক্ষরণ বাড়াতে পারে।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Return to hospital if you have bleeding, severe abdominal pain, persistent vomiting, or feel unusually sleepy or restless.",
+      "Avoid aspirin and ibuprofen unless prescribed."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Dengue and severe dengue", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue", "reference_text": "WHO dengue fact sheet and clinical guidance."},
+      {"title": "DGHS Bangladesh", "url": "http://www.dghs.gov.bd", "reference_text": "Bangladesh national dengue season guidance; check the current DGHS page."}
+    ],
+    "review_status": "in_review"
+  },
+  {
+    "slug": "diabetes-care-after-discharge",
+    "category": "Chronic care",
+    "audience": "patient",
+    "title_en": "Diabetes care after discharge",
+    "title_bn": "ডায়াবেটিস নিয়ে ছাড়ার পর যত্ন",
+    "description_en": "Medicines, blood sugar checks, foot care and when low sugar needs urgent help.",
+    "description_bn": "ওষুধ, রক্তে চিনি পরীক্ষা, পায়ের যত্ন এবং কখন চিনি কমা জরুরি।",
+    "content_en": "## Medicines\nTake your diabetes medicines exactly as written on the discharge summary. Never stop or change a dose on your own - ask your doctor.\n\n## Checking sugar\nCheck your blood sugar as often as your care team advised, and write down the numbers with the time and meal.\n\n## Meals\nEat regular meals with vegetables, whole grains and protein. Avoid sugary drinks and very large portions of rice at one time.\n\n## Low blood sugar (hypoglycaemia)\nShaking, sweating, confusion or feeling faint may mean your sugar is low. If you can swallow, take a little sugar or juice, then recheck. Tell someone nearby and contact your doctor.\n\n## Foot care\nLook at your feet daily for cuts, redness or blisters. Wear comfortable shoes and never walk barefoot.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## ওষুধ\nডিসচার্জ সারাংশে যেভাবে লেখা আছে ঠিক সেভাবেই ডায়াবেটিসের ওষুধ নিন। নিজে থেকে dose বন্ধ বা বদলাবেন না - চিকিৎসককে জিজ্ঞাসা করুন।\n\n## চিনি মাপা\nযতবার পরামর্শ দেওয়া হয়েছে ততবার রক্তে চিনি মাপুন এবং সময় ও খাবারের সাথে সংখ্যাগুলো লিখে রাখুন।\n\n## খাবার\nনিয়মিত খাবার খান - সবজি, আটার ভাত/গোটা দানা ও প্রোটিন। মিষ্টি পানীয় এবং একবারে বেশি ভাত এড়িয়ে চলুন।\n\n## রক্তে চিনি কমা (হাইপোগ্লাইসিমিয়া)\nহাত কাঁপা, ঘাম, বিভ্রান্তি বা দুর্বল লাগা মানে চিনি কম হতে পারে। গিলতে পারলে একটু চিনি বা জুস নিন, তারপর আবার মাপুন। পাশের কাউকে জানান এবং চিকিৎসকের সাথে যোগাযোগ করুন।\n\n## পায়ের যত্ন\nপ্রতিদিন পা দেখুন - কাটা, লাল ভাব বা ফোস্কা। আরামদায়ক জুতা পরুন, খালি পায়ে হাঁটবেন না।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Shaking, sweating or confusion can mean low blood sugar - act and tell someone.",
+      "Check your feet daily and report any wound."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Diabetes", "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes", "reference_text": "WHO diabetes fact sheet."},
+      {"title": "NHS - Diabetes", "url": "https://www.nhs.uk/conditions/diabetes/", "reference_text": "Patient education on living with diabetes."}
+    ],
+    "review_status": "in_review"
+  },
+  {
+    "slug": "cardiac-recovery-after-discharge",
+    "category": "Recovery",
+    "audience": "patient",
+    "title_en": "Heart care after discharge",
+    "title_bn": "হৃদরোগ নিয়ে ছাড়ার পর যত্ন",
+    "description_en": "Medicines, activity, warning signs and follow-up after a heart event.",
+    "description_bn": "হৃদরোগের ঘটনার পর ওষুধ, চলাফেরা, বিপদচিহ্ন ও ফলোআপ।",
+    "content_en": "## Chest pain - act fast\nIf you get chest pain, tightness, sweating or pain spreading to the arm or jaw: stop, sit, and call 999. Do not wait.\n\n## Medicines\nHeart medicines (blood thinners, blood pressure medicines, statins) are often life-long. Take them on time and never stop without your doctor.\n\n## Activity\nWalk a little every day and build up slowly. Avoid heavy lifting or straining until your doctor says it is safe.\n\n## Salt and weight\nLimit very salty food. Weigh yourself at the same time each morning - a sudden gain may mean fluid build-up; contact your doctor.\n\n## Swelling or breathlessness\nSwollen ankles or getting short of breath when lying flat should be reported quickly.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## বুকে ব্যথা - দ্রুত কাজ করুন\nবুকে ব্যথা, চাপ, ঘাম বা হাত/চোয়ালে ব্যথা ছড়ালে: থামুন, বসুন এবং ৯৯৯-এ কল করুন। অপেক্ষা করবেন না।\n\n## ওষুধ\nহৃদরোগের ওষুধ (রক্ত পাতলা, রক্তচাপের, স্ট্যাটিন) অনেক সময় জীবনভর চলে। সময়মতো নিন এবং চিকিৎসক ছাড়া বন্ধ করবেন না।\n\n## চলাফেরা\nপ্রতিদিন অল্প করে হাঁটুন, ধীরে ধীরে বাড়ান। চিকিৎসক অনুমতি দেবার আগে ভারী কিছু তোলা বা জোর করা এড়িয়ে চলুন।\n\n## লবণ ও ওজন\nঅতিরিক্ত লবণাক্ত খাবার কমান। প্রতিদিন একই সময়ে ওজন মাপুন - হঠাৎ ওজন বাড়লে শরীরে পানি জমতে পারে; চিকিৎসককে জানান।\n\n## ফোলা বা শ্বাসকষ্ট\nপা ফুলে গেলে বা শুয়ে থাকলে শ্বাসকষ্ট হলে দ্রুত জানানো উচিত।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Chest pain, sweating or pain spreading to the arm or jaw: call 999 immediately.",
+      "Do not stop heart medicines on your own."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Cardiovascular diseases", "url": "https://www.who.int/health-topics/cardiovascular-diseases", "reference_text": "WHO cardiovascular disease information."},
+      {"title": "NICE", "url": "https://www.nice.org.uk", "reference_text": "Clinical guideline library; search for your specific condition."}
+    ],
+    "review_status": "in_review"
+  },
+  {
+    "slug": "post-surgical-recovery",
+    "category": "Surgical care",
+    "audience": "patient",
+    "title_en": "Recovering from surgery",
+    "title_bn": "অপারেশনের পর সুস্থ হওয়া",
+    "description_en": "Wound care, medicines, movement and signs that need your surgeon.",
+    "description_bn": "ক্ষতের যত্ন, ওষুধ, চলাফেরা এবং কোন লক্ষণে সার্জনের কাছে যাবেন।",
+    "content_en": "## The wound\nKeep the wound clean and dry as your surgeon instructed. Wash your hands before touching the dressing. Do not apply home remedies or unproven ointments.\n\n## Medicines\nTake painkillers and antibiotics exactly as prescribed. Finish the antibiotic course even if you feel better.\n\n## Movement\nShort walks help your circulation and reduce clots. Avoid lifting heavy objects or driving until your surgeon allows it.\n\n## Signs to report\n- Fever above 101°F (38.3°C) or chills\n- Wound redness spreading, pus, bad smell or the edges opening\n- Increasing pain not helped by prescribed medicine\n- Shortness of breath or leg swelling\n\n## Follow-up\nAttend your wound check and follow-up appointment. Bring your medicine list.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## ক্ষত\nসার্জনের নির্দেশ অনুযায়ী ক্ষত পরিষ্কার ও শুকনো রাখুন। ড্রেসিং ধরার আগে হাত ধুয়ে নিন। ঘরোয়া টোটকা বা অপরীক্ষিত মলম লাগাবেন না।\n\n## ওষুধ\nব্যথানাশক ও অ্যান্টিবায়োটিক যেভাবে লেখা হয়েছে সেভাবে নিন। ভালো লাগলেও অ্যান্টিবায়োটিকের পুরো কোর্স শেষ করুন।\n\n## চলাফেরা\nঅল্প হাঁটা রক্ত চলাচল ভালো রাখে ও রক্ত জমাট কমায়। সার্জন অনুমতি না দিলে ভারী কিছু তোলা বা গাড়ি চালানো এড়িয়ে চলুন।\n\n## যেসব লক্ষণে জানাবেন\n- ১০১°F (৩৮.৩°C) এর বেশি জ্বর বা কাঁপুনি\n- ক্ষতের লাল ভাব ছড়ানো, পুঁজ, দুর্গন্ধ বা কিনারা খুলে যাওয়া\n- ওষুধেও না কমা ব্যথা\n- শ্বাসকষ্ট বা পা ফোলা\n\n## ফলোআপ\nক্ষত পরীক্ষা ও ফলোআপ অ্যাপয়েন্টমেন্টে যান। ওষুধের তালিকা সাথে নিন।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Fever, spreading redness, pus or a wound that opens needs urgent review.",
+      "Finish the prescribed antibiotic course."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Patient safety", "url": "https://www.who.int/health-topics/patient-safety", "reference_text": "WHO patient-safety guidance."},
+      {"title": "NHS - Recovering from surgery", "url": "https://www.nhs.uk", "reference_text": "General post-operative recovery information; search 'recovering from surgery'."}
+    ],
+    "review_status": "in_review"
+  },
+  {
+    "slug": "c-section-recovery",
+    "category": "Maternal care",
+    "audience": "patient",
+    "title_en": "Recovering after a caesarean section",
+    "title_bn": "সিজারিয়ানের পর সুস্থ হওয়া",
+    "description_en": "Wound care, pain, movement, feeding support and danger signs after a C-section.",
+    "description_bn": "সিজারের পর ক্ষতের যত্ন, ব্যথা, চলাফেরা, বুকের দুধ ও বিপদচিহ্ন।",
+    "content_en": "## The wound\nKeep the cut clean and dry. Notice any redness spreading, pus, or the wound opening - contact your hospital.\n\n## Pain and movement\nTake prescribed pain relief so you can move. Walk a little and stand up carefully. Avoid lifting more than your baby for a few weeks.\n\n## Bleeding\nVaginal bleeding slowly reduces over weeks. Soaking a pad within an hour, large clots or feeling faint is an emergency - call 999.\n\n## Breastfeeding\nFeed as often as your baby wants. If the breast is painful, red or you have fever, ask your hospital for support.\n\n## Emotional health\nFeeling low for a few days is common, but if sadness, anxiety or hopelessness lasts or feels severe, please talk to a health worker.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## ক্ষত\nকাটা স্থান পরিষ্কার ও শুকনো রাখুন। লাল ভাব ছড়ানো, পুঁজ বা ক্ষত খুলে যাওয়া দেখলে হাসপাতালে যোগাযোগ করুন।\n\n## ব্যথা ও চলাফেরা\nনড়াচড়া করতে পারার জন্য লেখা ব্যথানাশক নিন। অল্প হাঁটুন, সাবধানে উঠে দাঁড়ান। কয়েক সপ্তাহ শিশুর চেয়ে বেশি ভারী কিছু তুলবেন না।\n\n## রক্তক্ষরণ\nস্বাভাবিক রক্তক্ষরণ কয়েক সপ্তাহে কমে। এক ঘণ্টায় প্যাড ভিজে যাওয়া, বড় জমাট রক্ত বা দুর্বল লাগা জরুরি - ৯৯৯-এ কল করুন।\n\n## বুকের দুধ\nশিশু যতবার চায় ততবার খাওয়ান। স্তনে ব্যথা, লাল ভাব বা জ্বর হলে হাসপাতালের সহায়তা নিন।\n\n## মানসিক অবস্থা\nকয়েক দিন মন খারাপ হওয়া সাধারণ, কিন্তু দুঃখ, উদ্বেগ বা হতাশা দীর্ঘ হলে বা তীব্র হলে স্বাস্থ্যকর্মীর সাথে কথা বলুন।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Heavy bleeding, large clots or fainting after a C-section: call 999.",
+      "Fever or a painful, red breast needs medical review."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Maternal and newborn health", "url": "https://www.who.int/health-topics/maternal-health", "reference_text": "WHO maternal health guidance."},
+      {"title": "NICE", "url": "https://www.nice.org.uk", "reference_text": "Postnatal care guideline library."}
+    ],
+    "review_status": "in_review"
+  },
+  {
+    "slug": "infection-recovery-general",
+    "category": "Infection",
+    "audience": "patient",
+    "title_en": "Recovering from an infection",
+    "title_bn": "সংক্রমণ থেকে সেরে ওঠা",
+    "description_en": "Finishing medicines, rest, fluids and signs that the infection is not improving.",
+    "description_bn": "ওষুধ শেষ করা, বিশ্রাম, তরল এবং সংক্রমণ না কমার লক্ষণ।",
+    "content_en": "## Finish your medicines\nComplete the full course of antibiotics even if you feel better. Stopping early can let the infection return and create resistance.\n\n## Rest and fluids\nSleep when you can and drink enough water, oral saline or soup. Watch your urine colour - dark urine means drink more.\n\n## Hand hygiene\nWash your hands before preparing food and after the toilet to protect your family.\n\n## When it is not improving\nContact your hospital if fever lasts more than 3 days, pain worsens, you become confused, or you cannot keep fluids down.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## ওষুধ শেষ করুন\nভালো লাগলেও অ্যান্টিবায়োটিকের পুরো কোর্স শেষ করুন। অসম্পূর্ণ রাখলে সংক্রমণ আবার ফিরতে পারে এবং ওষুধ অকার্যকর হতে পারে।\n\n## বিশ্রাম ও তরল\nযখন পারেন ঘুমান এবং যথেষ্ট পানি, খাবার স্যালাইন বা স্যুপ পান করুন। প্রস্রাবের রং দেখুন - গাঢ় হলে আরও পান করুন।\n\n## হাত পরিষ্কার\nখাবার বানানোর আগে ও টয়লেটের পরে হাত ধুয়ে পরিবারকে রক্ষা করুন।\n\n## না কমলে\n৩ দিনের বেশি জ্বর, ব্যথা বাড়া, বিভ্রান্তি বা তরল কিছু না থাকলে হাসপাতালে যোগাযোগ করুন।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Finish the whole antibiotic course.",
+      "Fever over 3 days or worsening symptoms needs review."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Antimicrobial resistance", "url": "https://www.who.int/health-topics/antimicrobial-resistance", "reference_text": "WHO education on completing antibiotic courses."},
+      {"title": "CDC - Antibiotic use", "url": "https://www.cdc.gov/antibiotic-use/", "reference_text": "Patient education on safe antibiotic use."}
+    ],
+    "review_status": "in_review"
+  },
+  {
+    "slug": "hydration-and-nutrition-guidance",
+    "category": "Nutrition",
+    "audience": "general",
+    "title_en": "Hydration and nutrition during recovery",
+    "title_bn": "সুস্থ হওয়ার সময় পানি ও পুষ্টি",
+    "description_en": "Simple, practical eating and drinking guidance while you recover.",
+    "description_bn": "সুস্থ হওয়ার সময় সহজ ও ব্যবহারিক খাওয়া-দাওয়ার পরামর্শ।",
+    "content_en": "## Fluids\nAim for frequent small amounts of water, oral saline or soup. In hot weather or with fever, you need more. Very little urine is a warning sign.\n\n## Food\nEat small meals more often if your appetite is low. Include rice or roti, dal, vegetables, eggs, fish or poultry where available.\n\n## Oral saline\nIf you have diarrhoea or vomiting, use prepared oral rehydration salts mixed exactly as the packet says - not more concentrated.\n\n## What to limit\nVery salty, oily or sugary food and fizzy drinks, unless your doctor advises otherwise for your condition.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## তরল\nঅল্প অল্প করে বারবার পানি, খাবার স্যালাইন বা স্যুপ পান করুন। গরমে বা জ্বরে আরও দরকার। প্রস্রাব খুব কম হলে সাবধান হোন।\n\n## খাবার\nক্ষুধা কম থাকলে অল্প করে বেশি বার খান। ভাত বা রুটি, ডাল, সবজি, ডিম, মাছ বা মুরগি রাখুন যতটা সহজলভ্য।\n\n## খাবার স্যালাইন\nডায়রিয়া বা বমি হলে প্যাকেটে লেখা নিয়মে ঠিক সেই পরিমাণ পানিতে স্যালাইন মেশান - বেশি ঘন নয়।\n\n## যা কমাবেন\nঅতিরিক্ত লবণাক্ত, তেলাক্ত বা মিষ্টি খাবার ও কোল্ড ড্রিংক, যদি না চিকিৎসক আপনার রোগের জন্য অন্যথায় বলেন।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Very little urine, dizziness or a dry mouth may mean dehydration.",
+      "Mix oral rehydration salts exactly as the packet says."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Diarrhoea treatment", "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease", "reference_text": "WHO guidance on oral rehydration."},
+      {"title": "icddr,b", "url": "https://www.icddrb.org", "reference_text": "Bangladeshi research institution on diarrhoeal disease and treatment."}
+    ],
+    "review_status": "in_review"
+  },
+  {
+    "slug": "wound-care-education",
+    "category": "Surgical care",
+    "audience": "caregiver",
+    "title_en": "Caring for a wound at home",
+    "title_bn": "বাড়িতে ক্ষতের যত্ন",
+    "description_en": "How to keep a wound clean, change a dressing, and spot infection early.",
+    "description_bn": "ক্ষত পরিষ্কার রাখা, ড্রেসিং বদলানো এবং সংক্রমণ দ্রুত চেনা।",
+    "content_en": "## Before you start\nWash your hands with soap and water for at least 20 seconds. Prepare clean gloves if you have them and a clean surface.\n\n## Cleaning\nFollow your discharge instructions. Usually: gently clean with the solution your hospital gave, pat dry with clean gauze, then cover with a fresh dressing.\n\n## Do not\n- Use antiseptics or powders not advised by your care team\n- Touch the inside of the dressing\n- Let the wound soak in dirty water\n\n## Infection signs\nIncreasing redness or warmth, swelling, pus, bad smell, fever or the wound opening - contact the hospital promptly.\n\n## Record\nNote the date and how the wound looked each time; photos (with the patient's permission) help the doctor.\n\nThis is general education, not individual medical advice.",
+    "content_bn": "## শুরুর আগে\nসাবান ও পানি দিয়ে অন্তত ২০ সেকেন্ড হাত ধুন। থাকলে পরিষ্কার গ্লাভস ও পরিষ্কার জায়গা নিন।\n\n## পরিষ্কার করা\nডিসচার্জের নির্দেশনা অনুসরণ করুন। সাধারণত: হাসপাতালের দেওয়া দ্রবণ দিয়ে আলতো করে পরিষ্কার করুন, পরিষ্কার গজ দিয়ে শুকনা করুন, তারপর নতুন ড্রেসিং দিন।\n\n## করবেন না\n- যত্নদল না বললে অ্যান্টিসেপটিক বা পাউডার ব্যবহার\n- ড্রেসিংয়ের ভেতরের দিক স্পর্শ\n- ক্ষত নোংরা পানিতে ভেজানো\n\n## সংক্রমণের লক্ষণ\nলাল ভাব বা গরম ভাব বাড়া, ফোলা, পুঁজ, দুর্গন্ধ, জ্বর বা ক্ষত খুলে যাওয়া - দ্রুত হাসপাতালে যোগাযোগ করুন।\n\n## লিখে রাখুন\nপ্রতিবার তারিখ ও ক্ষত কেমন দেখাচ্ছে লিখুন; রোগীর সম্মতি নিয়ে ছবি তুললে চিকিৎসকের উপকার হয়।\n\nThis is general education, not individual medical advice.",
+    "warnings": [
+      "Wash hands before every dressing change.",
+      "Spreading redness, pus or fever means infection - get help promptly."
+    ],
+    "sources": [
+      {"title": "World Health Organization - Patient safety", "url": "https://www.who.int/health-topics/patient-safety", "reference_text": "WHO guidance on safe care practices."},
+      {"title": "NHS", "url": "https://www.nhs.uk", "reference_text": "General wound-care information; search 'how to care for a wound'."}
+    ],
+    "review_status": "in_review"
+  }
+]

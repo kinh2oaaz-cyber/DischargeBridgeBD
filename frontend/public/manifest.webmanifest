@@ -1,0 +1,20 @@
+{
+  "name": "DischargeBridge BD",
+  "short_name": "DischargeBridge",
+  "description": "From Hospital to Home, Safely. Understand your discharge papers, manage medicines and follow-ups, and track your recovery.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfaf6",
+  "theme_color": "#0f6b62",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

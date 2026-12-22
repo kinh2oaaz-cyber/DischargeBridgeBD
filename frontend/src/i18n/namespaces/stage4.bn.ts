@@ -1,0 +1,45 @@
+/** Stage 4 copy (Bangla): personalised recovery insights. */
+
+export const bn: Record<string, string> = {
+  'insights.title': 'আপনার সুস্থতার পর্যবেক্ষণ',
+  'insights.range': 'গত {days} দিনের আপনার রেকর্ডের ভিত্তিতে',
+  'insights.disclaimer':
+    'এগুলো আপনার নিজের লিখে রাখা তথ্য থেকে পাওয়া পর্যবেক্ষণ - চিকিৎসকের মূল্যায়ন নয়। এগুলো দিয়ে বোঝা যায় না আপনি স্বাভাবিকভাবে সুস্থ হচ্ছেন কি না। ডিসচার্জের নির্দেশনা মেনে চলুন, আর চিন্তা হলে চিকিৎসকের সাথে যোগাযোগ করুন।',
+  'insights.obs.insufficient_checkins':
+    'গত {days} দিনে মাত্র {recorded}টি চেক-ইন আছে। কোনো ধারা বোঝাতে অন্তত {needed}টি দরকার।',
+  'insights.obs.checkin_count': 'গত {days} দিনে আপনি {count}টি চেক-ইন করেছেন।',
+  'insights.obs.pain_decreased': 'আপনার লেখা ব্যথার মাত্রা সাম্প্রতিক চেক-ইনে কমেছে (প্রায় {change} পয়েন্ট)।',
+  'insights.obs.pain_increased':
+    'আপনার লেখা ব্যথার মাত্রা সাম্প্রতিক চেক-ইনে বেড়েছে (প্রায় {change} পয়েন্ট)। ব্যথা বাড়লে বা চিন্তা হলে চিকিৎসকের সাথে যোগাযোগ করুন।',
+  'insights.obs.pain_stable': 'সম্প্রতি আপনার লেখা ব্যথার মাত্রা প্রায় একই আছে।',
+  'insights.obs.pain_not_enough': 'ব্যথা মাত্র {count} বার লেখা হয়েছে - ধারা বোঝানোর জন্য এখনো যথেষ্ট নয়।',
+  'insights.obs.repeated_symptoms': 'এই উপসর্গগুলো একাধিকবার লিখেছেন:',
+  'insights.obs.tasks_progress': 'এই সময়ে লেখা {total}টি কাজের মধ্যে {done}টি সম্পন্ন করেছেন।',
+  'insights.obs.medicine_activity': 'এই সময়ে ওষুধের রেকর্ড: {taken}টি খেয়েছেন, {skipped}টি বাদ দিয়েছেন, {missed}টি মিস হয়েছে।',
+  'insights.obs.no_recent_checkins': 'এই সময়ে কোনো চেক-ইন নেই।',
+  'insights.obs.checkin_gap': 'শেষ চেক-ইন ছিল {days} দিন আগে।',
+
+  'warn.why': 'কেন এলো',
+  'reason.forgot': 'ভুলে গেছি',
+  'reason.unavailable': 'ওষুধ ছিল না',
+  'reason.unwell': 'শরীর খারাপ লাগছিল',
+  'reason.unclear_instructions': 'নির্দেশনা বুঝিনি',
+  'reason.intentional': 'ইচ্ছা করে বাদ দিয়েছি',
+  'reason.other': 'অন্য কিছু',
+  'meds.skipTitle': '{name} বাদ দেওয়া',
+  'meds.skipBody': 'কারণ লিখতে পারেন (ঐচ্ছিক)। এটি আপনার নিজের রেকর্ড - প্রেসক্রিপশন বদলায় না।',
+  'meds.reason': 'কারণ',
+  'meds.noReason': 'বলতে চাই না',
+  'meds.note': 'নোট',
+  'meds.noExtraDose': 'বাদ দেওয়া ডোজ শুধু রেকর্ড হয়। অ্যাপ কখনো অতিরিক্ত ডোজ নিতে বলবে না - সন্দেহ হলে চিকিৎসক বা ফার্মাসিস্টকে জিজ্ঞাসা করুন।',
+  'meds.correct': 'এন্ট্রি ঠিক করুন',
+  'meds.correctTitle': 'ওষুধের এন্ট্রি ঠিক করুন',
+  'meds.correctBody': 'ভুলে যাওয়া এন্ট্রি ঠিক করুন। পরিবর্তন অডিট ইতিহাসে থাকে।',
+  'meds.status': 'অবস্থা',
+  'meds.corrected': 'এন্ট্রি ঠিক করা হয়েছে',
+  'meds.correctionNotice': 'এটি শুধু আপনার ট্র্যাকিং রেকর্ড ঠিক করে - প্রেসক্রিপশন অপরিবর্তিত থাকে।',
+  'meds.historyTitle': 'ওষুধের ইতিহাস',
+  'meds.historyBody': 'খাওয়া, বাদ দেওয়া বা মিস হওয়া ডোজ এবং কারণ।',
+  'meds.noHistory': 'এখনো কোনো ওষুধের কার্যকলাপ নেই',
+  'meds.noHistoryBody': 'আপনার রেকর্ড করা ডোজ এখানে দেখা যাবে।',
+}
