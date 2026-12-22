@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
-import { LocaleProvider } from '../i18n'
+import { LocaleProvider } from '../i18n/LocaleProvider'
 import { WarningPanel } from './WarningPanel'
 import type { WarningSummary } from '../types/api'
 
