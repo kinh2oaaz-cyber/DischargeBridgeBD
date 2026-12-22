@@ -30,7 +30,7 @@ interface Page {
 }
 
 const MAX_PAGES = 10
-const ACCEPT = 'application/pdf,image/jpeg,image/png'
+const ACCEPT = 'application/pdf,image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif,.webp'
 
 export default function Scan() {
   const t = useT()
@@ -66,7 +66,7 @@ export default function Scan() {
       toast.error(t('scan.tooMany', { max: MAX_PAGES }))
       return
     }
-    const allowed = ['application/pdf', 'image/jpeg', 'image/png']
+    const allowed = ['application/pdf', 'image/jpeg', 'image/png', 'image/webp', 'image/heic', 'image/heif']
     if (!allowed.includes(file.type)) {
       toast.error(t('scan.badType'))
       return

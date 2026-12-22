@@ -171,6 +171,16 @@ def test_upload_validation(client: TestClient, monkeypatch):
     account = register(client)
     headers = auth(account["token"])
 
+    # a phone photo (WebP) is accepted and converted server-side
+    from tests.test_documents import make_webp
+
+    webp = client.post(
+        "/api/v1/scanner/scan",
+        files=[("files", ("page.webp", make_webp(), "image/webp"))],
+        headers=headers,
+    )
+    assert webp.status_code == 201, webp.text
+
     bad = client.post(
         "/api/v1/scanner/scan",
         files=[("files", ("notes.txt", b"hello", "text/plain"))],

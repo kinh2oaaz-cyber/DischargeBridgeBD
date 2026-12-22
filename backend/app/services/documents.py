@@ -21,6 +21,10 @@ ALLOWED_CONTENT_TYPES = {
     "image/png": ".png",
 }
 
+# Phone cameras often produce these; they are converted to JPEG before storage
+# because the database only accepts PDF/JPEG/PNG.
+PHONE_IMAGE_TYPES = {"image/heic", "image/heif", "image/webp"}
+
 _MAGIC = {
     "application/pdf": b"%PDF",
     "image/jpeg": b"\xff\xd8\xff",
@@ -64,9 +68,34 @@ def _verify_image(data: bytes) -> None:
         raise InvalidDocument("The image file could not be read") from exc
 
 
+def to_jpeg(data: bytes) -> bytes:
+    """Decode a phone photo (HEIC/HEIF/WebP) and re-encode it as JPEG."""
+    try:
+        import pillow_heif
+
+        pillow_heif.register_heif_opener()
+    except Exception:  # noqa: BLE001 - optional support
+        pass
+    try:
+        from PIL import Image
+
+        with Image.open(io.BytesIO(data)) as image:
+            rgb = image.convert("RGB")
+            output = io.BytesIO()
+            rgb.save(output, format="JPEG", quality=92)
+            return output.getvalue()
+    except Exception as exc:  # noqa: BLE001 - unreadable photo
+        raise InvalidDocument("The photo could not be read") from exc
+
+
 def store_document(*, filename: str, declared_type: str, data: bytes) -> StoredDocument:
     """Validate and persist an uploaded file. Raises InvalidDocument/TooLarge."""
     content_type = (declared_type or "").split(";")[0].strip().lower()
+    if content_type in PHONE_IMAGE_TYPES:
+        if len(data) > settings.max_upload_bytes:
+            raise DocumentTooLarge(f"Files must be {settings.MAX_UPLOAD_MB} MB or smaller")
+        data = to_jpeg(data)
+        content_type = "image/jpeg"
     if content_type not in ALLOWED_CONTENT_TYPES:
         raise InvalidDocument("Only PDF, JPG or PNG documents are accepted")
     if len(data) == 0:

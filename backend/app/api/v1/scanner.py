@@ -41,7 +41,7 @@ from app.services.records import get_record_or_404, require_record_access
 router = APIRouter(prefix="/scanner", tags=["scanner"])
 
 MAX_PAGES = 10
-_ALLOWED = {"application/pdf", "image/jpeg", "image/png"}
+_ALLOWED = {"application/pdf", "image/jpeg", "image/png", "image/webp", "image/heic", "image/heif"}
 _PROMPT_PATH = Path(__file__).resolve().parents[2] / "prompts" / "scanner_v1.txt"
 _PROMPT_VERSION = "scanner_v1"
 

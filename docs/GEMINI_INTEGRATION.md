@@ -28,7 +28,7 @@ patient browser (camera/file pages)
 
 ## Supported input
 
-- PDF, JPEG and PNG, up to 10 MB per page and 10 pages per scan (the same validation as the existing document upload).
+- PDF, JPEG and PNG, up to 10 MB per page and 10 pages per scan (the same validation as the existing document upload). HEIC/HEIF/WebP phone photos are converted to JPEG server-side before storage.
 - Bangla, English and mixed documents (the model is instructed to keep the original text).
 
 ## Structured output

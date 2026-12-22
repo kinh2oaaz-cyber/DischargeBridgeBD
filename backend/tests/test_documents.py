@@ -52,6 +52,14 @@ def make_png() -> bytes:
     return buffer.getvalue()
 
 
+def make_webp() -> bytes:
+    from PIL import Image
+
+    buffer = io.BytesIO()
+    Image.new("RGB", (24, 24), "white").save(buffer, format="WEBP")
+    return buffer.getvalue()
+
+
 def _record(client: TestClient, account: dict) -> dict:
     resp = client.post("/api/v1/discharges", json={"title": "Uploads"}, headers=auth(account["token"]))
     assert resp.status_code == 201
@@ -172,3 +180,17 @@ def test_document_belongs_to_record(client: TestClient):
         ).status_code
         == 404
     )
+
+
+def test_phone_photo_formats_are_converted_to_jpeg(client: TestClient):
+    account = register(client)
+    record = _record(client, account)
+
+    webp = _upload(client, record["id"], account["token"], "photo.webp", make_webp(), "image/webp")
+    assert webp.status_code == 201, webp.text
+    # the database only stores PDF/JPEG/PNG, so the photo is normalised
+    assert webp.json()["content_type"] == "image/jpeg"
+
+    # a bogus file declared as HEIC is still rejected
+    bad = _upload(client, record["id"], account["token"], "fake.heic", b"not an image", "image/heic")
+    assert bad.status_code == 422

@@ -1,4 +1,4 @@
-﻿import { useState, type FormEvent } from 'react'
+import { useState, type FormEvent } from 'react'
 import {
   ArrowLeft,
   CheckCircle2,
@@ -347,7 +347,7 @@ export default function RecordDetailPage() {
             <input
               type="file"
               className="sr-only"
-              accept="application/pdf,image/jpeg,image/png"
+              accept="application/pdf,image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif,.webp"
               disabled={uploading}
               onChange={(event) => {
                 const file = event.target.files?.[0]
