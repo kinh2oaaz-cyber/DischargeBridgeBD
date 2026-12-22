@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-22 · **Status:** deployment prepared, **not yet live**.
 
-A live deployment requires Vercel and Render accounts (or their API tokens) to be authorized by the project owner. Those credentials are not available in this environment, so live checks below are marked as pending instead of being claimed.
+The frontend deploys to GitHub Pages automatically. A public backend host is still required for the API. Those credentials are not available in this environment, so live checks below are marked as pending instead of being claimed.
 
 ## What was verified locally
 
@@ -23,7 +23,7 @@ A live deployment requires Vercel and Render accounts (or their API tokens) to b
 |---|---|
 | Frontend URL loads | Open `https://<app>.vercel.app` |
 | Backend URL reachable | `curl https://<api>/api/v1/health/ready` |
-| CORS between them | Sign in from the Vercel URL - the browser must not block the API |
+| CORS between them | Sign in from the GitHub Pages URL - the browser must not block the API |
 | Cross-origin refresh cookie | Sign in, reload, stay signed in (requires `ALLOWED_ORIGINS` to be exact and HTTPS) |
 | Direct URL refresh | Open `/app/recovery` directly |
 | PWA install prompt | Chrome DevTools → Application → Manifest (production build only) |

@@ -7,34 +7,26 @@ Two independently deployable pieces: the **FastAPI backend** (with PostgreSQL) a
 | Component | Service |
 |---|---|
 | Source code | GitHub (`kinh2oaaz-cyber/DischargeBridgeBD`) |
-| Frontend | Vercel (`frontend/`, config in `frontend/vercel.json`) |
-| Backend | Render (`backend/`, blueprint in `render.yaml`) |
+| Frontend | **GitHub Pages** - `https://kinh2oaaz-cyber.github.io/DischargeBridgeBD/` (`.github/workflows/deploy-pages.yml`) |
+| Backend | Any Python host (Render/Railway/Fly.io/VPS) - **GitHub Pages cannot run FastAPI** |
 | Database | Supabase PostgreSQL (existing project) |
 | CI | GitHub Actions (`.github/workflows/ci.yml`) |
 
-Configuration files are in the repository; the accounts themselves must be connected by the owner (see §5).
+### Frontend on GitHub Pages
 
-### Frontend on Vercel
-1. Import the GitHub repository in Vercel, set **Root Directory** to `frontend`.
-2. Environment variables: `VITE_API_ORIGIN=https://<backend-host>` (public, no secrets).
-3. Build: `npm run build`, output `dist` (Vercel reads `frontend/vercel.json`).
-4. SPA routing is handled by the rewrite in `vercel.json`; the service worker is served with `no-cache`.
+1. Repository Settings → Pages → Source: **GitHub Actions** (already enabled).
+2. `.github/workflows/deploy-pages.yml` runs after CI succeeds on `main`, builds with
+   `VITE_BASE_PATH=/<repository>/` and uploads `frontend/dist`.
+3. Set the repository variable `VITE_API_ORIGIN` (Settings → Variables → Actions) to the
+   public backend URL once the backend is hosted. Without it the site loads but API calls
+   have nowhere to go.
+4. Deep links work through the `404.html` SPA redirect already included.
 
-### Backend on Render
-1. Create a Blueprint from `render.yaml` (or a Web Service with root `backend`).
-2. Build: `pip install uv && uv sync --frozen --no-dev`; start: `uv run python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT`.
-3. Set the secret environment variables in the Render dashboard - `SECRET_KEY`, `DATABASE_URL`, `ALLOWED_ORIGINS` (the exact Vercel origin), `DXGPT_API_KEY` - never in the repository.
-4. Health check: `/api/v1/health`.
+### Backend hosting
 
-### Migrations
-Run them explicitly from a trusted machine, never automatically on every deploy:
-
-```powershell
-cd backend
-$env:DATABASE_URL = "<production Supabase URL>"
-uv run python -m alembic current        # confirm the revision
-uv run python -m alembic upgrade head   # after review and a backup
-```
+GitHub Pages serves static files only. The API needs a runtime host with a public HTTPS
+URL (Render, Railway, Fly.io or a VPS). Configure `ALLOWED_ORIGINS` there with the exact
+Pages origin `https://kinh2oaaz-cyber.github.io`.
 
 ## 1. Backend (FastAPI + PostgreSQL)
 

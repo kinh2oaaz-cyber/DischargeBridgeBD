@@ -131,12 +131,14 @@ All configuration is environment-driven - see [`.env.example`](.env.example) and
 
 | Component | Service | Config in repo |
 |---|---|---|
-| Frontend | Vercel | `frontend/vercel.json` |
-| Backend | Render | `render.yaml` |
+| Frontend | GitHub Pages | `.github/workflows/deploy-pages.yml` |
+| Backend | Any Python host (GitHub Pages cannot run FastAPI) | backend as-is |
 | Database | Supabase PostgreSQL | existing project |
 | CI | GitHub Actions | `.github/workflows/ci.yml` |
 
-Live URLs: **not deployed yet** - the Vercel and Render accounts must be connected by the owner. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [docs/ENVIRONMENT_VARIABLES.md](docs/ENVIRONMENT_VARIABLES.md).
+Frontend URL after deployment: **https://kinh2oaaz-cyber.github.io/DischargeBridgeBD/**
+
+The frontend needs the repository variable `VITE_API_ORIGIN` set to the public backend URL. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) and [docs/ENVIRONMENT_VARIABLES.md](docs/ENVIRONMENT_VARIABLES.md).
 
 ## Known limitations
 

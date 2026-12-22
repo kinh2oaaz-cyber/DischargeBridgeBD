@@ -2,7 +2,7 @@
 
 Full descriptions: [ENVIRONMENT.md](ENVIRONMENT.md). Template: [`.env.example`](../.env.example). Only placeholders belong in the repository - never real values.
 
-## Frontend (Vercel) - public, visible in the browser bundle
+## Frontend (GitHub Pages) - public, visible in the browser bundle
 
 | Variable | Example | Purpose |
 |---|---|---|
@@ -11,7 +11,7 @@ Full descriptions: [ENVIRONMENT.md](ENVIRONMENT.md). Template: [`.env.example`](
 
 Never put a secret in a `VITE_*` variable.
 
-## Backend (Render) - secret values set in the dashboard
+## Backend (any Python host) - secret values set in the host's dashboard
 
 | Variable | Production value |
 |---|---|
@@ -33,8 +33,8 @@ Never put a secret in a `VITE_*` variable.
 |---|---|
 | Local development | `backend/.env` (git-ignored), `frontend/.env.local` (git-ignored) |
 | Automated tests | set in `backend/tests/conftest.py`; uses the local `TEST_DATABASE_URL` |
-| Production frontend | Vercel project → Settings → Environment Variables |
-| Production backend | Render service → Environment |
+| Production frontend | GitHub repository variable VITE_API_ORIGIN (Settings -> Variables -> Actions) |
+| Production backend | Host dashboard (Render/Railway/Fly/VPS) → Environment |
 | CI | GitHub Actions workflow `env:` blocks (only non-secret test values) |
 
 ## GitHub Actions secrets (only if needed)
