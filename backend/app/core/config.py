@@ -57,7 +57,7 @@ class Settings(BaseSettings):
 
     # --- Gemini (discharge document scanning, server-side only) ---
     GEMINI_API_KEY: str = ""
-    GEMINI_MODEL: str = "gemini-2.5-flash"
+    GEMINI_MODEL: str = "gemini-3.8-flash"
     GEMINI_TIMEOUT_SECONDS: float = 120.0
 
     # --- Notifications (optional integrations) ---

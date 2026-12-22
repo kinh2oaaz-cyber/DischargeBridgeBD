@@ -17,7 +17,7 @@
 - **Formats:** PDF, JPEG, PNG (inline parts).
 - **Extraction:** patient/hospital details, documented diagnosis, medications (name, strength, dosage, route, frequency, timing, duration, instructions, warnings, source page/text, verification status), follow-ups, recovery instructions, documented warning signs, and uncertain items.
 - **Validation:** strict Pydantic schema (`ScanResult`); invalid output is rejected and never stored as instructions.
-- **Real integration test:** **not performed** - no `GEMINI_API_KEY` is configured. The integration is exercised with the provider mocked (9 backend tests).
+- **Real integration test:** performed on 2026-12-22 with `gemini-3.8-flash` on a synthetic PDF - the full scanner endpoint returned correctly structured data (patient, hospital, diagnosis, two medicines with strengths, a follow-up without an invented date, warnings). The provider occasionally returns `503 UNAVAILABLE` under load; the client retries with backoff. See SCANNER_TEST_REPORT.md.
 - **Failure handling:** missing key → 503 with pages kept; timeout/rate limit/upstream → 503; invalid output → 502.
 
 ## C. Patient recovery integration

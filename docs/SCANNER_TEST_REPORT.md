@@ -24,11 +24,21 @@
 
 ## Real Gemini integration test
 
-**Not performed** - no `GEMINI_API_KEY` is configured. Once a key is available:
+**Performed on 2026-12-22** with a real key and `gemini-3.8-flash` (the model list showed the older default `gemini-2.5-flash` is no longer available to new users).
 
-```powershell
-$env:GEMINI_API_KEY = "<key>"
-# then scan a synthetic discharge PDF through the app and compare the extracted fields
+A synthetic English discharge PDF was scanned through the real `/api/v1/scanner/scan` endpoint:
+
+```
+scan status: 201        model: gemini-3.8-flash
+document_type: Discharge Summary | language: English
+hospital: Demo Hospital | patient: Rahim Uddin
+diagnosis: Acute appendicitis, post appendectomy
+medications: [('Tab. Ceftriaxone', '1 gm', 'twice daily', 'conflicting_information'),
+              ('Tab. Paracetamol', '500 mg', '1+0+1', 'clear')]
+follow_ups: [(None, 'surgical OPD', 'clear')]   # "after 7 days" was NOT turned into a date
+instructions: 2 | warnings: 2 | uncertain: 1
 ```
 
-Do not treat the mocked tests as proof of the model's extraction quality.
+Observations: medicine names and doses were preserved verbatim, the relative follow-up phrase was correctly left without a date, and one medicine was honestly marked as conflicting rather than trusted.
+
+The provider returned intermittent `503 UNAVAILABLE` ("high demand") responses during testing; the client now retries transient failures with backoff. One run's worth of extraction quality is not a clinical evaluation.

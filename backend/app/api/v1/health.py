@@ -32,5 +32,6 @@ def ready(db: Session = Depends(get_db)) -> dict:
         "status": "ready",
         "database": "connected",
         "ai_provider_configured": settings.ai_configured,
+        "gemini_configured": settings.gemini_configured,
         "storage_path": settings.DOCUMENT_STORAGE_PATH,
     }
