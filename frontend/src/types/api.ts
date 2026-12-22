@@ -663,6 +663,80 @@ export interface CareTaskEvent {
   created_at: string
 }
 
+/* ------------------------------- Scanner ----------------------------------- */
+
+export interface ScanMedication {
+  name: string
+  strength: string | null
+  dosage: string | null
+  route: string | null
+  frequency: string | null
+  timing: string | null
+  duration: string | null
+  special_instructions: string | null
+  warnings: string | null
+  source_page: number | null
+  source_text: string | null
+  verification_status: string
+}
+
+export interface ScanFollowUp {
+  date: string | null
+  department: string | null
+  clinician: string | null
+  instructions: string | null
+  source_page: number | null
+  verification_status: string
+}
+
+export interface ScanInstruction {
+  category: string
+  instruction: string
+  source_page: number | null
+  verification_status: string
+}
+
+export interface ScanWarningSign {
+  text: string
+  source_page: number | null
+}
+
+export interface ScanUncertainItem {
+  field: string
+  extracted_text: string | null
+  reason_for_uncertainty: string
+  source_page: number | null
+}
+
+export interface ScanResult {
+  document_type: string | null
+  language: string | null
+  page_count: number | null
+  patient_name: string | null
+  hospital_name: string | null
+  department: string | null
+  clinician_name: string | null
+  admission_date: string | null
+  discharge_date: string | null
+  diagnosis: string | null
+  hospital_course: string | null
+  medications: ScanMedication[]
+  follow_ups: ScanFollowUp[]
+  recovery_instructions: ScanInstruction[]
+  warning_signs: ScanWarningSign[]
+  uncertain_items: ScanUncertainItem[]
+}
+
+export interface ScanResponse {
+  record_id: string
+  extraction_id: string
+  version: number
+  documents: { id: string; original_filename: string; content_type: string; size_bytes: number; extraction_status: string }[]
+  result: ScanResult
+  provider: string
+  model: string
+}
+
 /* --------------------------- Emergency QR card ------------------------------ */
 
 export interface EmergencyCard {

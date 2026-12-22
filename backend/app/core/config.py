@@ -55,6 +55,11 @@ class Settings(BaseSettings):
     DXGPT_API_KEY: str = ""
     DXGPT_TIMEOUT_SECONDS: float = 90.0
 
+    # --- Gemini (discharge document scanning, server-side only) ---
+    GEMINI_API_KEY: str = ""
+    GEMINI_MODEL: str = "gemini-2.5-flash"
+    GEMINI_TIMEOUT_SECONDS: float = 120.0
+
     # --- Notifications (optional integrations) ---
     SMTP_HOST: str = ""
     SMTP_PORT: int = 587
@@ -80,6 +85,10 @@ class Settings(BaseSettings):
     @property
     def ai_configured(self) -> bool:
         return bool(self.ai_api_key)
+
+    @property
+    def gemini_configured(self) -> bool:
+        return bool(self.GEMINI_API_KEY.strip())
 
     @property
     def max_upload_bytes(self) -> int:

@@ -21,6 +21,7 @@ const Recovery = lazy(() => import('./pages/recovery'))
 const Timeline = lazy(() => import('./pages/timeline'))
 const Assistant = lazy(() => import('./pages/assistant'))
 const Medications = lazy(() => import('./pages/medications'))
+const Scan = lazy(() => import('./pages/scan'))
 const FollowUps = lazy(() => import('./pages/followups'))
 const Tasks = lazy(() => import('./pages/tasks'))
 const Warnings = lazy(() => import('./pages/warnings'))
@@ -81,6 +82,7 @@ export default function App() {
               <Route path="timeline" element={<Timeline />} />
               <Route path="assistant" element={<Assistant />} />
               <Route path="medications" element={<Medications />} />
+              <Route path="scan" element={<Scan />} />
               <Route path="followups" element={<FollowUps />} />
               <Route path="tasks" element={<Tasks />} />
               <Route path="warnings" element={<Warnings />} />

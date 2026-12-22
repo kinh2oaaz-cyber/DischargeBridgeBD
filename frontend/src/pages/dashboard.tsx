@@ -5,6 +5,7 @@ import {
   ClipboardCheck,
   FileText,
   Pill,
+  ScanLine,
   ShieldCheck,
   Users,
 } from 'lucide-react'
@@ -359,7 +360,10 @@ export default function Dashboard() {
             })}
           </p>
           <div className="flex flex-wrap gap-2">
-            <Link to="/app/recovery" className="btn btn-primary">
+            <Link to="/app/scan" className="btn btn-primary">
+              <ScanLine className="h-4 w-4" aria-hidden="true" /> {t('scan.cta')}
+            </Link>
+            <Link to="/app/recovery" className="btn btn-secondary">
               {t('dash.quickCheckin')}
             </Link>
             <Link to="/app/medications" className="btn btn-secondary">

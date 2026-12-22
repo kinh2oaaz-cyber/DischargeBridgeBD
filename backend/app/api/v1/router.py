@@ -21,6 +21,7 @@ from app.api.v1 import (
     medications,
     notifications,
     recovery,
+    scanner,
     tasks,
     today,
     users,
@@ -44,6 +45,7 @@ api_router.include_router(clinical.router)
 api_router.include_router(recovery.router)
 api_router.include_router(today.router)
 api_router.include_router(assistant.router)
+api_router.include_router(scanner.router)
 api_router.include_router(emergency.router)
 api_router.include_router(notifications.router)
 api_router.include_router(analytics.router)
